@@ -10,8 +10,8 @@
 설치:
 
 ```
-/plugin marketplace add <GitHub 아이디>/hr-plugin
-/plugin install hr-plugin@hr-team
+/plugin marketplace add narcisse1117/hr-plugin-v2
+/plugin install hr-plugin@hr-team-v2
 ```
 
 - 점수는 퇴사 확률이 아니라 HR이 먼저 확인할 순서입니다.

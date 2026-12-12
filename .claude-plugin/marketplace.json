@@ -1,6 +1,6 @@
 {
-  "name": "hr-team",
-  "owner": { "name": "hr-team" },
+  "name": "hr-team-v2",
+  "owner": { "name": "hr-team-v2" },
   "plugins": [
     {
       "name": "hr-plugin",
