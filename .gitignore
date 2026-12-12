@@ -1,0 +1,11 @@
+# 인사 데이터와 분석 결과는 올리지 않는다
+*.xlsx
+*.xls
+*.csv
+*.json.bak
+hr_기록_*.json
+# 생성된 대시보드(데이터 포함)와 스킬 압축본
+make_dashboard/dashboard*.html
+*.zip
+model-test/
+__pycache__/
